@@ -1,0 +1,30 @@
+ArbreAfficher :
+- Je pointe sur la première fiche de l'arbre
+- À chaque fiche de l'arbre, la fonction affiche le champ Identite avec la fonction IdentiteAfficher.
+- Puis le champ Identite du champ Pere de la fiche (inconnu s'il est vide).
+- Puis le champ Identite du champ Mere de la fiche (inconnue s'il est vide).
+- Puis la fonction passe à la fiche suivante et ainsi de suite.
+
+ArbreAjouterPersonne :
+- J'alloue une structure Fiche et j'affecte tous les champs, sauf l'Identité, à NULL.
+- Si l'arbre est vide, la première et la dernière fiche de l'arbre est la fiche créée.
+- Sinon, elle est ajoutée après la dernière et devient la dernière fiche de l'arbre.
+
+ArbreLiberer :
+- Je prends la seconde fiche de l'arbre et je libère la première, puis la seconde devient la première fiche de l'arbre et ainsi de suite.
+
+ArbreAjouterLienParente :
+- Je pointe sur la première fiche de l'arbre
+- À chaque fiche de l'arbre, si le champ Identifiant de sa structure Identite correspond à celui de IdEnfant, la fiche est pointée par enfant
+- Sinon s'il correspond à celui de IdParent, la fiche est pointée par parent.
+- Puis la fonction passe à la fiche suivante et ainsi de suite.
+- La fonction affecte ensuite la fiche parent trouvé au champ Pere ou Mere de la fiche enfant en fonction du paramètre parente.
+
+ArbreLireLienParentef :
+- Si le fichier est vide, la fonction retourne NULL.
+- J'ai initialisé une variable position qui mémorise la position actuelle, et un caractère pour lire le prochain caractère.
+- À chaque ligne, le premier caractère est lu (fgetc), et s'il s'agit de \n (ligne vide, ou que la fin du fichier est atteinte), la fonction retourne 0.
+- Sinon, la position actuelle est ramenée à celle mémorisée, c'est-à-dire celle précédant l'information.
+- L'information est ensuite lue et enregistrée dans la variable correspondante.
+- Le fscanf n'incluant pas le caractère espace, un fgetc permet de le sauter, puis la position est mise à jour, la fonction lit l'information suivante et ainsi de suite.
+

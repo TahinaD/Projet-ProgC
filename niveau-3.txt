@@ -1,0 +1,16 @@
+ArbreEcrireGV :
+- J'écris les lignes dont les éléments ne dépendent pas de l'arbre comme elles sont.
+- La fonction fait une boucle pour écrire les noeuds hommes.
+- Puis une autre boucle pour écrire les noeuds femmes.
+- Puis une autre pour écrire les liens de parenté connus.
+
+ArbreAfficherAscendants :
+- La fonction parcourt l'arbre en entier et mémorise la fiche de la personne recherchée si elle la trouve.
+- Elle appelle ensuite la fonction récursive locale (qui n'affiche qu'un warning, mais permet quand même une exécution sans erreur) qui affiche l'identité de la personne, puis affiche récursivement les identités des ascendants.
+
+ArbreEcrireAscendantsGV :
+- J'écris les lignes dont les éléments ne dépendent pas de l'arbre comme elles sont.
+- La fonction parcourt l'arbre en entier et mémorise la fiche de la personne recherchée si elle la trouve.
+- Elle écrit la couleur du noeud de la personne en fonction de son sexe.
+- Puis elle décrit les informations de son noeud.
+- Elle appelle ensuite la fonction récursive locale (qui n'affiche qu'un warning, mais permet quand même une exécution sans erreur) qui écrit récursivement la description des noeuds de ses ascendants lorsqu'ils sont connus.

@@ -1,0 +1,11 @@
+IdentiteCreer :
+- J'ai initialisé un compteur pour chaque chaine de caractères allouée afin de compter l'espace mémoire nécessaire en effectuant une boucle jusqu'à l'indicateur de fin (\0) et en ajoutant un espace en plus, puis j'ai fait une boucle for pour copier les caractères de la chaine en paramètres dans la chaine allouée.
+
+IdentiteLiref :
+- Si le fichier est vide, la fonction retourne NULL.
+- J'ai initialisé une variable position qui mémorise la position actuelle, et une chaine de caractères pour lire chaque ligne (j'ai déjà essayé d'initiliser une variable de type caractère pour lire le caractère suivant, mais j'ai rencontré trop de problèmes durant l'implémentation).
+- À chaque ligne, la ligne est lue (fgets) et si elle est vide (ou que la fin du fichier est atteinte), la fonction retourne NULL.
+- Sinon, la position actuelle est ramenée à celle mémorisée, c'est-à-dire celle précédant l'information.
+- L'information est ensuite lue et enregistrée dans la variable correspondante.
+- Le fscanf n'incluant pas le caractère \n, un fgetc permet de le sauter, puis la position est mise à jour, la fonction lit la ligne suivante et ainsi de suite.
+- Une fois toutes les informations stockées, les variables les contenant sont passées en paramètres dans l'appel de la fonction IdentiteCreer et l'identité créée est retournée.
